@@ -1,5 +1,5 @@
 /* Network first, so new deploys show up at once. The cache is only for offline use. */
-const CACHE = 'rungo-v2';
+const CACHE = 'rungo-v3';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {

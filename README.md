@@ -29,6 +29,10 @@ Set a target pace on the start screen to get "speed up" / "slow down" cues.
 The default "Run.Go voice" plays recorded words through Web Audio so it can play alongside music.
 The "Phone voice" option may pause music. Voice clips were generated with Kokoro TTS (Apache-2.0).
 
+## No sound?
+Tap **Test sound** on the start screen. Turn media volume up, and on iPhone turn silent mode off.
+If it is still silent, try **loud mode** or **phone voice** (both may pause music).
+
 ## Background running
 - **Pocket mode** (recommended): black screen, stray touches ignored, GPS keeps working.
 - Phones, especially iPhone, can pause GPS and audio when the app is hidden or locked. Guaranteed
